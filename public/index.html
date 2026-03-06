@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>E-Commerce Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+<div class="logo">🛒 MyStore</div>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProducts()">
+<!-- <span class="search-icon" onclick="searchProducts()">🔍</span> -->
+</div>
+
+<div class="nav-right">
+<button class="login-btn">Login</button>
+<span class="cart">🛒 Cart (0)</span>
+</div>
+
+</div>
+
+
+<!-- Products Section -->
+
+<section class="products-section">
+
+<div id="products" class="products-container"></div>
+
+</section>
+
+<!-- 
+Shopping Cart -->
+
+ <!-- <section class="cart-section">
+
+<div class="cart-box">
+
+<h2>Shopping Cart</h2>
+
+<ul id="cart"></ul>
+
+<p>Total: ₹<span id="total">0</span></p>
+
+<button class="checkout">Checkout</button>
+
+</div>
+
+</section>  -->
+<section class="offers">
+
+<h2 class="offers-title">🔥 Special Offers</h2>
+
+<div class="offers-container">
+
+<div class="offer-card">
+<h3>👟 Shoes</h3>
+<p class="old-price">₹1000</p>
+<p class="new-price">₹700</p>
+<span class="discount">30% OFF</span>
+<button>Shop Now</button>
+</div>
+
+<div class="offer-card">
+<h3>⌚ Watch</h3>
+<p class="old-price">₹2000</p>
+<p class="new-price">₹1400</p>
+<span class="discount">30% OFF</span>
+<button>Shop Now</button>
+</div>
+
+<div class="offer-card">
+<h3>🎧 Headphones</h3>
+<p class="old-price">₹5000</p>
+<p class="new-price">₹3500</p>
+<span class="discount">30% OFF</span>
+<button>Shop Now</button>
+</div>
+
+<div class="offer-card">
+<h3>📱 Mobiles</h3>
+<p class="old-price">₹150000</p>
+<p class="new-price">₹120000</p>
+<span class="discount">20% OFF</span>
+<button>Shop Now</button>
+</div>
+
+</div>
+</section>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-section">
+<h3>MyStore</h3>
+<p>Your one-stop online shop for electronics,fashion,accessories and groceries.</p>
+</div>
+
+<div class="footer-section">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">Cart</a></li>
+<li><a href="#">Login</a></li>
+</ul>
+</div>
+
+<div class="footer-section">
+<h4>Customer Service</h4>
+<ul>
+<li><a href="#">Help Center</a></li>
+<li><a href="#">Returns</a></li>
+<li><a href="#">Shipping Info</a></li>
+<li><a href="#">Order Tracking</a></li>
+</ul>
+</div>
+
+<div class="footer-section">
+<h4>Contact Us</h4>
+<p>Email: support@mystore.com</p>
+<p>Phone: +91 9876543210</p>
+<p>Hyderabad, India</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 MyStore. All Rights Reserved.</p>
+</div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

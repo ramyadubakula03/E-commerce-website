@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Signup</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+<div class="login-box">
+
+<h2>Create Account</h2>
+
+<input id="name" type="text" placeholder="Enter Name">
+
+<input id="email" type="email" placeholder="Enter Email">
+
+<input id="password" type="password" placeholder="Enter Password">
+
+<button onclick="signup()">Signup</button>
+
+<p>Already have account? <a href="login.html">Login</a></p>
+
+</div>
+
+<script>
+
+function signup(){
+
+fetch("/signup",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({
+name:name.value,
+email:email.value,
+password:password.value
+})
+})
+.then(res=>res.json())
+.then(data=>{
+alert(data.message);
+
+if(data.message==="Signup successful"){
+window.location.href="login.html";
+}
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
